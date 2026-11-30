@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # site-generator-speed-01 — a faster makefun-site
 
 [![make.fun site-generator-speed-01](https://make.fun/badge/site-generator-speed-01-run-20261122.svg)](https://make.fun/bounty/site-generator-speed-01-run-20261122)
@@ -13,3 +15,7 @@ interpreting them on every page.
 Verified locally: all 3 practice cases identical to the expected output
 (and to the baseline), `grade-local` passed 3 of 3, and the build step
 itself runs about 2.2x faster than the reference on CPU time.
+
+---
+
+Support this work: [GitHub Sponsors](https://github.com/sponsors/eightman999)
